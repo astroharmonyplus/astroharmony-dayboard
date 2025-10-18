@@ -201,7 +201,6 @@ async function checkForUpdates() {
     </header>
 
     <!-- Day header -->
-    <h2 class="text-3xl text-fuchsia-600">Tailwind sanity check</h2>
     <section class="rounded-xl border bg-white p-5 shadow-sm">
       <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
         <div>
